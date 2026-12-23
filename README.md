@@ -6,6 +6,7 @@ A [Claude Code](https://claude.com/claude-code) skill that gives any UI a Christ
 - Festive styling is an overlay behind the gate, so the base theme is never edited.
 - Test without changing the system date: `?christmas=1` / `?christmas=0`.
 - Respects `prefers-reduced-motion`, keeps text contrast, never blocks clicks.
+- Realistic snow for web pages ([snow.js](.claude/skills/chrismestyle-anything/snow.js), no dependencies): it piles up on buttons, the pointer digs through it, loose lumps tumble and spill, and a sideways sweep rolls a snowball. Console: `snow()`, `snow(99)`, `snow(-99)`.
 - Works for web, and the same idea applies to Unity, Unreal, Monkey C and native UIs.
 
 ## Install
